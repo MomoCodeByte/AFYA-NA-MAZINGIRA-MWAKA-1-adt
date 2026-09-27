@@ -1,4 +1,4 @@
-﻿html,body{margin:0;min-height:100%;background:#d8dde2;font-family:Arial,sans-serif}
+html,body{margin:0;min-height:100%;background:#d8dde2;font-family:Arial,sans-serif}
 body{display:flex;justify-content:center;align-items:flex-start}
 main{width:100%;padding:18px 10px 112px;box-sizing:border-box}
 .page-shell{position:relative;width:min(100%,900px);margin:0 auto;background:#fff;box-shadow:0 8px 30px #0004}
@@ -144,13 +144,7 @@ main{width:100%;padding:18px 10px 112px;box-sizing:border-box}
 @media(max-width:760px){.semantic-page{box-shadow:none}.semantic-page.frontmatter-blue::before,.semantic-page.frontmatter-blue::after{background-size:2px 2px}}
 
 /* Keep every viewer control reachable on narrow phones. */
-@media(max-width:640px){
-  main{padding-bottom:148px}
-  #nav-container>div{display:flex!important;flex-wrap:wrap!important;align-items:center!important;height:auto!important;min-height:108px!important;padding:4px 8px!important;gap:2px!important}
-  #nav-container>div>.order-1{order:1!important;flex:1 1 46%!important;min-width:0!important}
-  #nav-container>div>.order-2{order:2!important;flex:0 1 auto!important;min-width:0!important}
-  #nav-container>div>.order-3{order:3!important;flex:1 0 100%!important;min-width:0!important;justify-content:center!important;gap:4px!important;padding-left:0!important}
-}
+
 
 #content{opacity:1!important;width:min(100%,992px);margin:0 auto}.pdf-word-active{background:rgba(255,224,46,.68);box-shadow:0 0 0 1px rgba(170,125,0,.30);mix-blend-mode:multiply}.single-voice-panel{display:none;position:fixed;z-index:9999;right:18px;bottom:84px;align-items:center;gap:8px;padding:12px 14px;border-radius:14px;background:#fff;color:#222;box-shadow:0 8px 30px #0005}.single-voice-panel.is-open{display:flex}.single-voice-panel button{width:42px;height:42px;border:0;border-radius:9px;background:#eee;font-size:19px;cursor:pointer}.single-voice-panel label{display:flex;align-items:center;gap:7px}.single-voice-panel input{width:92px}@media(max-width:640px){.single-voice-panel{left:8px;right:8px;bottom:74px;justify-content:center}.single-voice-panel input{width:64px}}
 

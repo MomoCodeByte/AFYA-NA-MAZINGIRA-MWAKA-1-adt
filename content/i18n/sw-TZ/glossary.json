@@ -1,1 +1,756 @@
-﻿{}
+{
+  "Afya": {
+    "word": "Afya",
+    "definition": "Hali ya mwili na akili kuwa vizuri.",
+    "variations": []
+  },
+  "Mazingira": {
+    "word": "Mazingira",
+    "definition": "Vitu na hali zinazotuzunguka mahali tunapoishi.",
+    "variations": []
+  },
+  "Kitabu": {
+    "word": "Kitabu",
+    "definition": "Kurasa zilizokusanywa pamoja zenye maandishi au picha za kusoma.",
+    "variations": [
+      "vitabu"
+    ]
+  },
+  "Mwanafunzi": {
+    "word": "Mwanafunzi",
+    "definition": "Mtu anayejifunza shuleni au sehemu nyingine ya kujifunzia.",
+    "variations": [
+      "wanafunzi"
+    ]
+  },
+  "Kundirika": {
+    "word": "Kundirika",
+    "definition": "Kundi la wanafunzi wanaojifunza katika kiwango kimoja cha elimu.",
+    "variations": []
+  },
+  "Elimu": {
+    "word": "Elimu",
+    "definition": "Maarifa na ujuzi unaopatikana kwa kujifunza.",
+    "variations": []
+  },
+  "Taasisi": {
+    "word": "Taasisi",
+    "definition": "Shirika lililoanzishwa kufanya kazi maalumu.",
+    "variations": [
+      "TET"
+    ]
+  },
+  "Serikali": {
+    "word": "Serikali",
+    "definition": "Chombo kinachoongoza na kusimamia nchi.",
+    "variations": []
+  },
+  "Hakiuzwi": {
+    "word": "Hakiuzwi",
+    "definition": "Kitu hakiruhusiwi kuuzwa.",
+    "variations": []
+  },
+  "MEMKWA": {
+    "word": "MEMKWA",
+    "definition": "Mpango wa Elimu ya Msingi kwa Walioikosa.",
+    "variations": []
+  },
+  "Kuhesabu": {
+    "word": "Kuhesabu",
+    "definition": "Kutaja namba ili kujua idadi ya vitu.",
+    "variations": []
+  },
+  "Hisabati": {
+    "word": "Hisabati",
+    "definition": "Somo la namba, maumbo, vipimo na matumizi yake.",
+    "variations": []
+  },
+  "Kusoma": {
+    "word": "Kusoma",
+    "definition": "Kutambua na kuelewa maandishi.",
+    "variations": []
+  },
+  "Kuandika": {
+    "word": "Kuandika",
+    "definition": "Kutumia alama au herufi kuweka ujumbe.",
+    "variations": []
+  },
+  "Michezo": {
+    "word": "Michezo",
+    "definition": "Shughuli za kujiburudisha au kuimarisha mwili.",
+    "variations": []
+  },
+  "Sanaa": {
+    "word": "Sanaa",
+    "definition": "Kazi za ubunifu kama kuchora, kuimba na kuigiza.",
+    "variations": []
+  },
+  "Ukurasa": {
+    "word": "Ukurasa",
+    "definition": "Upande mmoja wa karatasi katika kitabu.",
+    "variations": [
+      "kurasa"
+    ]
+  },
+  "Toleo": {
+    "word": "Toleo",
+    "definition": "Kitabu kilichochapishwa kwa mara fulani.",
+    "variations": []
+  },
+  "Haki": {
+    "word": "Haki",
+    "definition": "Jambo ambalo mtu anastahili kupata au kuruhusiwa kufanya.",
+    "variations": []
+  },
+  "Idhini": {
+    "word": "Idhini",
+    "definition": "Ruhusa ya kufanya jambo.",
+    "variations": []
+  },
+  "Baruapepe": {
+    "word": "Baruapepe",
+    "definition": "Ujumbe unaotumwa kwa njia ya mtandao wa kompyuta.",
+    "variations": []
+  },
+  "Tovuti": {
+    "word": "Tovuti",
+    "definition": "Mahali pa kupata taarifa kwenye mtandao.",
+    "variations": []
+  },
+  "Yaliyomo": {
+    "word": "Yaliyomo",
+    "definition": "Orodha ya sehemu za kitabu na kurasa zake.",
+    "variations": []
+  },
+  "Sura": {
+    "word": "Sura",
+    "definition": "Sehemu kubwa ya kitabu inayozungumzia mada fulani.",
+    "variations": []
+  },
+  "Shukurani": {
+    "word": "Shukurani",
+    "definition": "Maneno ya kuonesha kufurahia msaada au jambo jema.",
+    "variations": []
+  },
+  "Utangulizi": {
+    "word": "Utangulizi",
+    "definition": "Maelezo ya mwanzo yanayotambulisha jambo.",
+    "variations": []
+  },
+  "Maudhui": {
+    "word": "Maudhui",
+    "definition": "Mambo yanayozungumziwa katika kitabu au somo.",
+    "variations": []
+  },
+  "Ujuzi": {
+    "word": "Ujuzi",
+    "definition": "Uwezo wa kufanya jambo vizuri baada ya kujifunza.",
+    "variations": []
+  },
+  "Binadamu": {
+    "word": "Binadamu",
+    "definition": "Mtu; kiumbe mwenye uwezo wa kufikiri na kuzungumza.",
+    "variations": []
+  },
+  "Mwili": {
+    "word": "Mwili",
+    "definition": "Sehemu zote zinazounda mtu au mnyama.",
+    "variations": []
+  },
+  "Kiungo": {
+    "word": "Kiungo",
+    "definition": "Sehemu ya mwili yenye kazi maalumu.",
+    "variations": [
+      "viungo"
+    ]
+  },
+  "Macho": {
+    "word": "Macho",
+    "definition": "Viungo vya mwili vinavyotumika kuona.",
+    "variations": [
+      "jicho"
+    ]
+  },
+  "Masikio": {
+    "word": "Masikio",
+    "definition": "Viungo vya mwili vinavyotumika kusikia.",
+    "variations": [
+      "sikio"
+    ]
+  },
+  "Pua": {
+    "word": "Pua",
+    "definition": "Kiungo cha mwili kinachotumika kunusa na kupitisha hewa.",
+    "variations": []
+  },
+  "Mdomo": {
+    "word": "Mdomo",
+    "definition": "Sehemu ya uso inayotumika kula na kuzungumza.",
+    "variations": []
+  },
+  "Mikono": {
+    "word": "Mikono",
+    "definition": "Viungo vinavyotumika kushika na kufanya kazi mbalimbali.",
+    "variations": [
+      "mkono"
+    ]
+  },
+  "Miguu": {
+    "word": "Miguu",
+    "definition": "Viungo vinavyotumika kusimama na kutembea.",
+    "variations": [
+      "mguu"
+    ]
+  },
+  "Ngozi": {
+    "word": "Ngozi",
+    "definition": "Sehemu inayofunika na kulinda mwili kwa nje.",
+    "variations": []
+  },
+  "Meno": {
+    "word": "Meno",
+    "definition": "Sehemu ngumu za kinywa zinazotumika kukata na kutafuna chakula.",
+    "variations": []
+  },
+  "Umbo": {
+    "word": "Umbo",
+    "definition": "Mwonekano wa nje wa kitu.",
+    "variations": [
+      "maumbo"
+    ]
+  },
+  "Rangi": {
+    "word": "Rangi",
+    "definition": "Sifa ya kitu inayoonekana kama nyekundu, kijani au bluu.",
+    "variations": []
+  },
+  "Sauti": {
+    "word": "Sauti",
+    "definition": "Kitu kinachosikika kutoka kwa mtu, mnyama au chanzo kingine.",
+    "variations": []
+  },
+  "Milio": {
+    "word": "Milio",
+    "definition": "Sauti zinazotolewa na vitu au viumbe.",
+    "variations": []
+  },
+  "Harufu": {
+    "word": "Harufu",
+    "definition": "Hali ya kitu inayotambuliwa kwa kunusa.",
+    "variations": []
+  },
+  "Vijidudu": {
+    "word": "Vijidudu",
+    "definition": "Viumbe vidogo sana; baadhi yake husababisha magonjwa.",
+    "variations": []
+  },
+  "Zoezi": {
+    "word": "Zoezi",
+    "definition": "Kazi ya kufanya ili kujifunza au kuimarisha ujuzi.",
+    "variations": []
+  },
+  "Swali": {
+    "word": "Swali",
+    "definition": "Maneno yanayotumika kuuliza jambo.",
+    "variations": [
+      "maswali"
+    ]
+  },
+  "Sentensi": {
+    "word": "Sentensi",
+    "definition": "Kundi la maneno linalotoa maana kamili.",
+    "variations": []
+  },
+  "Chakula": {
+    "word": "Chakula",
+    "definition": "Kitu kinacholiwa ili kuupa mwili nguvu na kuusaidia kukua.",
+    "variations": [
+      "vyakula"
+    ]
+  },
+  "Salama": {
+    "word": "Salama",
+    "definition": "Hali ya kuwa bila hatari.",
+    "variations": []
+  },
+  "Usafi": {
+    "word": "Usafi",
+    "definition": "Hali ya kutokuwa na uchafu.",
+    "variations": []
+  },
+  "Magonjwa": {
+    "word": "Magonjwa",
+    "definition": "Hali zinazofanya mwili usifanye kazi vizuri.",
+    "variations": [
+      "ugonjwa",
+      "maradhi"
+    ]
+  },
+  "Wadudu": {
+    "word": "Wadudu",
+    "definition": "Viumbe wadogo kama nzi, mende na mbu.",
+    "variations": [
+      "mdudu"
+    ]
+  },
+  "Matunda": {
+    "word": "Matunda",
+    "definition": "Mazao ya mimea kama embe, chungwa na ndizi.",
+    "variations": [
+      "tunda"
+    ]
+  },
+  "Jokofu": {
+    "word": "Jokofu",
+    "definition": "Kifaa cha kuweka vitu katika hali ya ubaridi.",
+    "variations": []
+  },
+  "Kabati": {
+    "word": "Kabati",
+    "definition": "Samani yenye sehemu za kuhifadhia vitu.",
+    "variations": []
+  },
+  "Kawa": {
+    "word": "Kawa",
+    "definition": "Kifuniko kinachotumika kufunika chakula.",
+    "variations": []
+  },
+  "Ungo": {
+    "word": "Ungo",
+    "definition": "Kifaa kipana kilichosukwa, kinachotumika kupepeta nafaka au kufunika chakula.",
+    "variations": []
+  },
+  "Sahani": {
+    "word": "Sahani",
+    "definition": "Chombo kinachotumika kuwekea chakula.",
+    "variations": []
+  },
+  "Maji": {
+    "word": "Maji",
+    "definition": "Kimiminika kinachotumika kunywa, kuosha na kwa kazi nyingine.",
+    "variations": []
+  },
+  "Kuchemsha": {
+    "word": "Kuchemsha",
+    "definition": "Kupasha kimiminika moto hadi kianze kutoa mapovu na mvuke.",
+    "variations": []
+  },
+  "Kuchuja": {
+    "word": "Kuchuja",
+    "definition": "Kupitisha kimiminika kwenye kichujio ili kutenganisha uchafu unaoonekana.",
+    "variations": []
+  },
+  "Kuhifadhi": {
+    "word": "Kuhifadhi",
+    "definition": "Kuweka kitu mahali kinapofaa kwa matumizi ya baadaye.",
+    "variations": [
+      "hifadhi"
+    ]
+  },
+  "Madhara": {
+    "word": "Madhara",
+    "definition": "Matokeo mabaya ya jambo.",
+    "variations": []
+  },
+  "Faida": {
+    "word": "Faida",
+    "definition": "Matokeo mazuri au manufaa ya jambo.",
+    "variations": [
+      "manufaa"
+    ]
+  },
+  "Vifaa": {
+    "word": "Vifaa",
+    "definition": "Vitu vinavyotumika kufanya kazi fulani.",
+    "variations": []
+  },
+  "Mazoezi": {
+    "word": "Mazoezi",
+    "definition": "Shughuli za kuusogeza mwili ili kuimarisha uwezo wake.",
+    "variations": []
+  },
+  "Misuli": {
+    "word": "Misuli",
+    "definition": "Sehemu za mwili zinazosaidia viungo kusogea.",
+    "variations": []
+  },
+  "Kujikinga": {
+    "word": "Kujikinga",
+    "definition": "Kuchukua hatua za kuepuka hatari au madhara.",
+    "variations": []
+  },
+  "Mavazi": {
+    "word": "Mavazi",
+    "definition": "Nguo zinazovaliwa mwilini.",
+    "variations": []
+  },
+  "Kinywa": {
+    "word": "Kinywa",
+    "definition": "Sehemu ya mdomo yenye meno na ulimi.",
+    "variations": []
+  },
+  "Mswaki": {
+    "word": "Mswaki",
+    "definition": "Kifaa chenye brashi ya kusafishia meno.",
+    "variations": [
+      "miswaki"
+    ]
+  },
+  "Kusukutua": {
+    "word": "Kusukutua",
+    "definition": "Kuzungusha maji kinywani na kuyatema.",
+    "variations": []
+  },
+  "Kitambaa": {
+    "word": "Kitambaa",
+    "definition": "Kipande cha nguo kinachotumika kufuta au kufunika kitu.",
+    "variations": [
+      "vitambaa"
+    ]
+  },
+  "Taulo": {
+    "word": "Taulo",
+    "definition": "Kitambaa kinachotumika kukausha maji mwilini.",
+    "variations": []
+  },
+  "Kucha": {
+    "word": "Kucha",
+    "definition": "Sehemu ngumu zinazoota kwenye ncha za vidole.",
+    "variations": []
+  },
+  "Kikata kucha": {
+    "word": "Kikata kucha",
+    "definition": "Kifaa maalumu cha kufupishia kucha.",
+    "variations": []
+  },
+  "Sabuni": {
+    "word": "Sabuni",
+    "definition": "Kitu kinachotumika pamoja na maji kuondoa uchafu.",
+    "variations": []
+  },
+  "Brashi": {
+    "word": "Brashi",
+    "definition": "Kifaa chenye nyuzi au manyoya magumu cha kusafishia.",
+    "variations": []
+  },
+  "Mkasi": {
+    "word": "Mkasi",
+    "definition": "Kifaa chenye makali mawili kinachotumika kukata.",
+    "variations": []
+  },
+  "Nywele": {
+    "word": "Nywele",
+    "definition": "Nyuzi zinazoota kichwani.",
+    "variations": []
+  },
+  "Chawa": {
+    "word": "Chawa",
+    "definition": "Wadudu wadogo wanaoweza kuishi kwenye nywele au mavazi.",
+    "variations": []
+  },
+  "Jasho": {
+    "word": "Jasho",
+    "definition": "Maji yanayotoka kwenye ngozi, hasa mwili unapopata joto.",
+    "variations": []
+  },
+  "Kuoga": {
+    "word": "Kuoga",
+    "definition": "Kusafisha mwili kwa maji.",
+    "variations": []
+  },
+  "Dodoki": {
+    "word": "Dodoki",
+    "definition": "Kifaa cha kujisugulia mwili wakati wa kuoga.",
+    "variations": []
+  },
+  "Beseni": {
+    "word": "Beseni",
+    "definition": "Chombo kipana kinachotumika kuwekea maji au kufulia.",
+    "variations": []
+  },
+  "Kufua": {
+    "word": "Kufua",
+    "definition": "Kuosha nguo kwa maji na sabuni.",
+    "variations": []
+  },
+  "Nguo": {
+    "word": "Nguo",
+    "definition": "Vitu vya kitambaa vinavyovaliwa mwilini.",
+    "variations": []
+  },
+  "Kusuuza": {
+    "word": "Kusuuza",
+    "definition": "Kuosha kwa maji safi ili kuondoa sabuni au uchafu uliobaki.",
+    "variations": [
+      "suuza"
+    ]
+  },
+  "Vibanio": {
+    "word": "Vibanio",
+    "definition": "Vifaa vidogo vya kushikilia nguo kwenye kamba.",
+    "variations": []
+  },
+  "Pasi": {
+    "word": "Pasi",
+    "definition": "Kifaa cha kunyoosha nguo kwa joto.",
+    "variations": []
+  },
+  "Umeme": {
+    "word": "Umeme",
+    "definition": "Nishati inayotumika kuwasha taa na kuendesha vifaa mbalimbali.",
+    "variations": []
+  },
+  "Mkaa": {
+    "word": "Mkaa",
+    "definition": "Kitu cheusi kinachopatikana baada ya kuchoma kuni kwa hewa kidogo.",
+    "variations": []
+  },
+  "Vyombo": {
+    "word": "Vyombo",
+    "definition": "Vifaa kama vikombe, sahani na sufuria.",
+    "variations": []
+  },
+  "Kiosheo": {
+    "word": "Kiosheo",
+    "definition": "Kifaa cha kusugulia vyombo wakati wa kuviosha.",
+    "variations": []
+  },
+  "Kichanja": {
+    "word": "Kichanja",
+    "definition": "Jukwaa lenye nafasi za kupitisha hewa, linalotumika kukaushia au kuhifadhia vitu.",
+    "variations": []
+  },
+  "Choo": {
+    "word": "Choo",
+    "definition": "Sehemu maalumu ya kujisaidia haja kubwa au ndogo.",
+    "variations": []
+  },
+  "Mfuniko": {
+    "word": "Mfuniko",
+    "definition": "Kitu kinachowekwa juu ya chombo au shimo ili kulifunga.",
+    "variations": []
+  },
+  "Virusi": {
+    "word": "Virusi",
+    "definition": "Vijidudu vidogo sana vinavyoweza kusababisha magonjwa.",
+    "variations": []
+  },
+  "VVU": {
+    "word": "VVU",
+    "definition": "Kifupi cha Virusi Vya UKIMWI.",
+    "variations": []
+  },
+  "UKIMWI": {
+    "word": "UKIMWI",
+    "definition": "Kifupi cha Upungufu wa Kinga Mwilini.",
+    "variations": []
+  },
+  "Kinga": {
+    "word": "Kinga",
+    "definition": "Ulinzi dhidi ya madhara au magonjwa.",
+    "variations": []
+  },
+  "Takataka": {
+    "word": "Takataka",
+    "definition": "Vitu vilivyotupwa kwa sababu havihitajiki tena.",
+    "variations": []
+  },
+  "Fagio": {
+    "word": "Fagio",
+    "definition": "Kifaa cha kukusanya uchafu kwa kufagia.",
+    "variations": []
+  },
+  "Jembe": {
+    "word": "Jembe",
+    "definition": "Kifaa cha kuchimbia au kulimia udongo.",
+    "variations": []
+  },
+  "Reki": {
+    "word": "Reki",
+    "definition": "Kifaa chenye meno cha kukusanyia nyasi na takataka.",
+    "variations": []
+  },
+  "Pipa": {
+    "word": "Pipa",
+    "definition": "Chombo kikubwa cha kuhifadhia vitu.",
+    "variations": []
+  },
+  "Mbegu": {
+    "word": "Mbegu",
+    "definition": "Sehemu ya mmea inayoweza kuota na kuwa mmea mpya.",
+    "variations": []
+  },
+  "Miche": {
+    "word": "Miche",
+    "definition": "Mimea michanga inayoweza kuhamishwa na kupandwa sehemu nyingine.",
+    "variations": [
+      "mche"
+    ]
+  },
+  "Miti": {
+    "word": "Miti",
+    "definition": "Mimea mikubwa yenye shina gumu.",
+    "variations": [
+      "mti"
+    ]
+  },
+  "Maua": {
+    "word": "Maua",
+    "definition": "Sehemu za mimea zenye rangi mbalimbali ambazo husaidia uzazi wa mmea.",
+    "variations": [
+      "ua"
+    ]
+  },
+  "Kitalu": {
+    "word": "Kitalu",
+    "definition": "Sehemu iliyoandaliwa kwa kusia mbegu na kukuza miche.",
+    "variations": []
+  },
+  "Unyevu": {
+    "word": "Unyevu",
+    "definition": "Hali ya kuwa na maji kiasi.",
+    "variations": []
+  },
+  "Kumwagilia": {
+    "word": "Kumwagilia",
+    "definition": "Kuweka maji kwenye mimea au udongo.",
+    "variations": [
+      "mwagilia"
+    ]
+  },
+  "Hatarishi": {
+    "word": "Hatarishi",
+    "definition": "Kinachoweza kusababisha madhara.",
+    "variations": []
+  },
+  "Hatari": {
+    "word": "Hatari",
+    "definition": "Uwezekano wa jambo kusababisha madhara.",
+    "variations": []
+  },
+  "Jeraha": {
+    "word": "Jeraha",
+    "definition": "Sehemu ya mwili iliyoumia au kuharibika.",
+    "variations": [
+      "majeraha"
+    ]
+  },
+  "Tahadhari": {
+    "word": "Tahadhari",
+    "definition": "Uangalifu unaochukuliwa ili kuepuka hatari.",
+    "variations": []
+  },
+  "Alama": {
+    "word": "Alama",
+    "definition": "Mchoro au ishara inayotoa ujumbe.",
+    "variations": [
+      "ishara"
+    ]
+  },
+  "Barabara": {
+    "word": "Barabara",
+    "definition": "Njia iliyotengenezwa kwa watu na vyombo vya usafiri.",
+    "variations": []
+  },
+  "Kivuko": {
+    "word": "Kivuko",
+    "definition": "Sehemu iliyotengwa kwa kuvuka barabara, mto au eneo jingine.",
+    "variations": []
+  },
+  "Sumu": {
+    "word": "Sumu",
+    "definition": "Kitu kinachoweza kudhuru mwili kikiingia ndani yake.",
+    "variations": []
+  },
+  "Viumbe hai": {
+    "word": "Viumbe hai",
+    "definition": "Vitu vyenye uhai, kama watu, wanyama na mimea.",
+    "variations": []
+  },
+  "Wanyama": {
+    "word": "Wanyama",
+    "definition": "Viumbe hai kama ng'ombe, mbwa, simba na ndege.",
+    "variations": [
+      "mnyama"
+    ]
+  },
+  "Mimea": {
+    "word": "Mimea",
+    "definition": "Viumbe hai kama miti, nyasi na maua.",
+    "variations": []
+  },
+  "Wafugwao": {
+    "word": "Wafugwao",
+    "definition": "Wanyama wanaotunzwa na watu.",
+    "variations": []
+  },
+  "Pori": {
+    "word": "Pori",
+    "definition": "Eneo lenye miti, nyasi na wanyama wa mwituni.",
+    "variations": [
+      "porini"
+    ]
+  },
+  "Mmea": {
+    "word": "Mmea",
+    "definition": "Kiumbe hai kama mti, ua au nyasi.",
+    "variations": []
+  },
+  "Huduma": {
+    "word": "Huduma",
+    "definition": "Msaada unaotolewa kwa mtu anayehitaji.",
+    "variations": [
+      "msaada"
+    ]
+  },
+  "Huduma ya kwanza": {
+    "word": "Huduma ya kwanza",
+    "definition": "Msaada wa awali kwa mtu aliyeumia au kuugua ghafla kabla ya kupata matibabu zaidi.",
+    "variations": []
+  },
+  "Ajali": {
+    "word": "Ajali",
+    "definition": "Tukio lisilotarajiwa linaloweza kusababisha majeraha au uharibifu.",
+    "variations": []
+  },
+  "Taarifa": {
+    "word": "Taarifa",
+    "definition": "Ujumbe unaoeleza jambo lililotokea au linalohitaji kujulikana.",
+    "variations": []
+  },
+  "Sanduku": {
+    "word": "Sanduku",
+    "definition": "Chombo chenye kifuniko cha kuhifadhia vitu.",
+    "variations": []
+  },
+  "Kipimajoto": {
+    "word": "Kipimajoto",
+    "definition": "Kifaa kinachotumika kupima joto.",
+    "variations": []
+  },
+  "Glovu": {
+    "word": "Glovu",
+    "definition": "Vifuniko vinavyovaliwa mikononi kwa ajili ya ulinzi au kazi maalumu.",
+    "variations": []
+  },
+  "Bendeji": {
+    "word": "Bendeji",
+    "definition": "Kitambaa maalumu cha kufungia sehemu iliyojeruhiwa.",
+    "variations": []
+  },
+  "Pamba": {
+    "word": "Pamba",
+    "definition": "Nyuzi laini zinazotumika kutengeneza nguo au vifaa vya usafi.",
+    "variations": []
+  },
+  "Michubuko": {
+    "word": "Michubuko",
+    "definition": "Majeraha madogo kwenye sehemu ya juu ya ngozi.",
+    "variations": []
+  },
+  "Igizo": {
+    "word": "Igizo",
+    "definition": "Kitendo cha kuonesha tukio kwa kuiga wahusika wake.",
+    "variations": []
+  }
+}

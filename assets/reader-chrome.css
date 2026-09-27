@@ -1,0 +1,39 @@
+/* Reader chrome uses the same font and native responsive components as Writing. */
+#nav-container, #nav-container *, #interface-container, #interface-container *,
+[data-slot="sheet-content"], [data-slot="sheet-content"] *,
+[data-slot="popover-content"], [data-slot="popover-content"] * {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+}
+@media (max-width: 767.98px) {
+  [data-reader-audio-controls] {
+    width: calc(100vw - 20px) !important;
+    max-width: 380px !important;
+    min-width: 0 !important;
+    flex-wrap: nowrap !important;
+    gap: 2px !important;
+  }
+  [data-reader-audio-controls] > button {
+    flex: 0 0 36px;
+    width: 36px !important;
+    min-width: 36px;
+    height: 44px !important;
+  }
+  [data-reader-audio-controls] > [data-slot="dropdown-menu-trigger"] {
+    flex: 1 1 72px;
+    width: auto !important;
+    min-width: 0 !important;
+    padding: 0 6px !important;
+    overflow: hidden;
+  }
+  [data-reader-audio-controls] > [data-slot="dropdown-menu-trigger"] > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  #nav-container > .fixed.bottom-0 {
+    width: 100vw;
+    max-width: 100vw;
+    left: 0;
+    right: 0;
+  }
+}
