@@ -2,8 +2,58 @@
   "use strict";
 
   var VIDEO_SELECTOR = 'video[src*="/video/"]';
+  var SIGN_LANGUAGE_LABEL = "Lugha ya alama";
   var enhancedHandles = new WeakSet();
   var scheduled = false;
+
+  function replaceLegacyPhrase(value) {
+    if (!value) return value;
+    return value
+      .replace(/Lugha ya ishara/g, SIGN_LANGUAGE_LABEL)
+      .replace(/lugha ya ishara/g, "lugha ya alama");
+  }
+
+  function correctSignLanguageLabels() {
+    Array.prototype.forEach.call(document.querySelectorAll('button[data-dock-trigger]'), function (button) {
+      var hand = button.querySelector('svg.lucide-hand, svg[class*="lucide-hand"]');
+      if (!hand) return;
+      if (button.getAttribute("aria-label") !== SIGN_LANGUAGE_LABEL) {
+        button.setAttribute("aria-label", SIGN_LANGUAGE_LABEL);
+      }
+      if (button.getAttribute("title") !== SIGN_LANGUAGE_LABEL) {
+        button.setAttribute("title", SIGN_LANGUAGE_LABEL);
+      }
+      button.setAttribute("data-sign-language-toggle", "");
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll(
+      '#interface-container [aria-label], #interface-container [title], ' +
+      '#nav-container [aria-label], #nav-container [title], [role="tooltip"]'
+    ), function (element) {
+      ["aria-label", "title"].forEach(function (attribute) {
+        var current = element.getAttribute(attribute);
+        var corrected = replaceLegacyPhrase(current);
+        if (corrected !== current) element.setAttribute(attribute, corrected);
+      });
+      if (element.getAttribute("role") === "tooltip") {
+        var tooltipText = element.textContent.trim();
+        if (/^(Lugha ya ishara|Sign language)$/i.test(tooltipText)) {
+          element.textContent = SIGN_LANGUAGE_LABEL;
+        }
+      }
+    });
+
+    [document.getElementById("interface-container"), document.getElementById("nav-container")]
+      .filter(Boolean)
+      .forEach(function (root) {
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+        var node;
+        while ((node = walker.nextNode())) {
+          var corrected = replaceLegacyPhrase(node.nodeValue);
+          if (corrected !== node.nodeValue) node.nodeValue = corrected;
+        }
+      });
+  }
 
   function viewportSize() {
     var viewport = window.visualViewport;
@@ -122,6 +172,7 @@
 
   function install() {
     scheduled = false;
+    correctSignLanguageLabels();
     var foundPlayer = false;
     Array.prototype.forEach.call(document.querySelectorAll(VIDEO_SELECTOR), function (video) {
       var player = video.parentElement;
@@ -143,7 +194,12 @@
     window.requestAnimationFrame(install);
   }
 
-  new MutationObserver(scheduleInstall).observe(document.documentElement, { childList: true, subtree: true });
+  new MutationObserver(scheduleInstall).observe(document.documentElement, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["aria-label", "title"]
+  });
   window.addEventListener("resize", scheduleInstall);
   window.addEventListener("orientationchange", scheduleInstall);
   if (window.visualViewport) window.visualViewport.addEventListener("resize", scheduleInstall);
