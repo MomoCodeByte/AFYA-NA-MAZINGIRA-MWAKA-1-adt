@@ -1,31 +1,92 @@
-/* Keep the native sign-language player reachable and touch-draggable. */
+/* Keep the sign-language player visible without covering learning content or reader controls. */
+:root {
+  --sign-language-panel-width: 320px;
+  --sign-language-dock-gap: 16px;
+  --sign-language-reader-clearance: 76px;
+}
+
 [data-sign-language-player] {
   display: block !important;
   visibility: visible !important;
   opacity: 1 !important;
   z-index: 59 !important;
+  box-sizing: border-box !important;
+  width: min(var(--sign-language-panel-width), calc(100vw - 2rem)) !important;
   max-width: calc(100vw - 2rem) !important;
-  max-height: var(--sign-language-available-height, calc(100dvh - 76px)) !important;
+  max-height: var(
+    --sign-language-available-height,
+    calc(100dvh - var(--sign-language-reader-clearance) - var(--sign-language-dock-gap))
+  ) !important;
 }
+
 [data-sign-language-player] video {
   display: block !important;
   width: 100% !important;
   visibility: visible !important;
   opacity: 1 !important;
-  max-height: calc(var(--sign-language-available-height, 100dvh - 76px) - 44px) !important;
+  max-height: calc(var(--sign-language-available-height, 100dvh - 92px) - 44px) !important;
 }
+
 [data-sign-language-drag-handle] {
-  touch-action: none !important;
   -webkit-user-select: none !important;
   user-select: none !important;
 }
-@media (max-width: 767.98px) {
+
+[data-sign-language-dock] {
+  box-sizing: border-box;
+}
+
+/* A reserved side rail keeps the 320px player outside the book at desktop widths. */
+@media (min-width: 1100px) and (min-height: 360px) {
+  body[data-sign-language-active] {
+    box-sizing: border-box;
+    padding-right: calc(var(--sign-language-panel-width) + 2rem);
+  }
+
+  [data-sign-language-dock] {
+    flex: 0 0 0;
+    width: 0;
+    height: 0;
+  }
+
   [data-sign-language-player] {
-    max-width: calc(100vw - 1rem) !important;
-    max-height: var(--sign-language-available-height, calc(100dvh - 4.5rem - env(safe-area-inset-bottom))) !important;
+    position: fixed !important;
+    top: var(--sign-language-dock-gap) !important;
+    right: max(var(--sign-language-dock-gap), env(safe-area-inset-right)) !important;
+    bottom: auto !important;
+    left: auto !important;
+    margin: 0 !important;
+    transform: none !important;
   }
+}
+
+/* Tablets and phones place the player after the page so no answer area is obscured. */
+@media (max-width: 1099.98px), (max-height: 359.98px) {
+  body[data-sign-language-active] {
+    display: block;
+  }
+
+  [data-sign-language-dock] {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0.75rem 0.5rem calc(6rem + env(safe-area-inset-bottom));
+  }
+
+  [data-sign-language-player] {
+    position: relative !important;
+    inset: auto !important;
+    margin: 0 auto !important;
+    max-height: none !important;
+    transform: none !important;
+  }
+
   [data-sign-language-player] video {
-    max-height: calc(var(--sign-language-available-height, 100dvh - 76px) - 44px) !important;
+    max-height: none !important;
   }
-  [data-sign-language-drag-handle] { min-height: 44px !important; }
+
+  [data-sign-language-drag-handle] {
+    min-height: 44px !important;
+    touch-action: auto !important;
+  }
 }
